@@ -3,6 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="index, follow">
   <title>Casa Palmeri — Ospitalità autentica a Roma, Noto e Avola</title>
   <meta name="description" content="Casa Palmeri: tre destinazioni nel cuore dell'Italia. Camere a Roma Aurelio, suite nel palazzo barocco di Noto, agriturismo biologico ad Avola. Famiglia Breitschmid-Heiniger.">
 
@@ -12,12 +13,16 @@
   <meta property="og:site_name"   content="Casa Palmeri">
   <meta property="og:title"       content="Casa Palmeri — Ospitalità autentica a Roma, Noto e Avola">
   <meta property="og:description" content="Tre destinazioni nel cuore dell'Italia: Roma, Noto, Avola. Ospitalità della famiglia Breitschmid-Heiniger.">
-  <meta property="og:image"       content="https://casapalmeri.it/wp-content/uploads/2024/12/logo-per-header.png">
+  <meta property="og:image"       content="https://casapalmeri.it/wp-content/uploads/2025/05/Web_IMG6999.jpg">
   <meta property="og:url"         content="https://casapalmeri.it/">
+  <meta name="twitter:card"       content="summary_large_image">
+  <meta name="twitter:title"      content="Casa Palmeri — Ospitalità autentica a Roma, Noto e Avola">
+  <meta name="twitter:image"      content="https://casapalmeri.it/wp-content/uploads/2025/05/Web_IMG6999.jpg">
 
+  <link rel="preload" as="image" href="https://casapalmeri.it/wp-content/uploads/2025/05/Web_IMG6999.jpg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;1,400&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 
   <script type="application/ld+json">
@@ -28,6 +33,7 @@
     "description": "Ospitalità italiana autentica della famiglia Breitschmid-Heiniger a Roma, Noto e Avola.",
     "url": "https://casapalmeri.it",
     "logo": "https://casapalmeri.it/wp-content/uploads/2024/12/logo-per-header.png",
+    "image": "https://casapalmeri.it/wp-content/uploads/2025/05/Web_IMG6999.jpg",
     "email": "info@casapalmeri.it",
     "telephone": "+393922538500",
     "sameAs": [
@@ -75,12 +81,16 @@
     <div class="hero-bg" style="background-image:url('https://casapalmeri.it/wp-content/uploads/2025/05/Web_IMG6999.jpg')"></div>
     <div class="hero-overlay"></div>
     <div class="hero-content">
-      <span class="eyebrow" data-i18n="hero.eyebrow">La famiglia Breitschmid-Heiniger vi dà il benvenuto</span>
-      <h1 data-i18n="hero.h1">Il vostro angolo d'Italia autentica</h1>
-      <p data-i18n="hero.p">Tre destinazioni. Un'anima. La calda ospitalità tra Roma, Noto e Avola.</p>
-      <div class="hero-ctas">
-        <a href="#destinazioni" class="btn btn-primary" data-i18n="hero.cta1">Scopri le destinazioni</a>
-        <a href="roma.html" class="btn btn-outline" data-i18n="hero.cta2">Prenota ora</a>
+      <div>
+        <span class="eyebrow hero-eyebrow" data-i18n="hero.eyebrow">La famiglia Breitschmid-Heiniger vi dà il benvenuto</span>
+        <h1 data-i18n="hero.h1">Il vostro angolo d'Italia autentica</h1>
+        <div class="hero-actions">
+          <a href="#destinazioni" class="btn btn-text-light" data-i18n="hero.cta1">Scopri le destinazioni</a>
+          <a href="roma.html" class="btn btn-outline-light" data-i18n="hero.cta2">Prenota ora</a>
+        </div>
+      </div>
+      <div class="hero-right">
+        <p data-i18n="hero.p">Tre destinazioni. Un'anima. La calda ospitalità tra Roma, Noto e Avola.</p>
       </div>
     </div>
     <div class="scroll-hint" aria-hidden="true">
@@ -89,75 +99,90 @@
     </div>
   </section>
 
-  <!-- ── Destinations ──────────────────────────────────────────── -->
-  <section class="section section-alt" id="destinazioni">
-    <div class="section-header fade-up">
-      <span class="eyebrow" data-i18n="dest.eyebrow">Le nostre destinazioni</span>
-      <h2 data-i18n="dest.h2">Tre luoghi, un'anima</h2>
-      <div class="divider"></div>
-      <p class="mt-xs" data-i18n="dest.p">Da Roma a Noto, fino ai vigneti biologici di Avola: ogni luogo porta la firma della famiglia Breitschmid-Heiniger.</p>
-    </div>
+  <!-- ── Destination strip ─────────────────────────────────── -->
+  <div class="dest-strip" id="destinazioni" role="list">
 
-    <div class="dest-grid">
-      <article class="dest-card fade-up">
-        <div class="dest-card-bg" style="background-image:url('https://casapalmeri.it/wp-content/uploads/2025/01/monte-del-gallo-149.jpg')"></div>
-        <div class="dest-card-overlay"></div>
-        <div class="dest-card-body">
-          <h3 data-i18n="dest.roma.h3">Roma</h3>
-          <p class="dest-card-sub" data-i18n="dest.roma.sub">Aurelio · Prati · Vaticano</p>
-          <p data-i18n="dest.roma.p">Camere intime nel cuore di Roma, tra giardini privati e terrazze con vista.</p>
-          <a href="roma.html" class="btn btn-primary" data-i18n="dest.roma.btn">Scopri Roma</a>
-        </div>
-      </article>
+    <a href="roma.html" class="dest-item" role="listitem">
+      <div class="dest-item-bg" style="background-image:url('https://casapalmeri.it/wp-content/uploads/2025/01/monte-del-gallo-149.jpg')"></div>
+      <div class="dest-item-overlay"></div>
+      <div class="dest-item-body">
+        <span class="dest-item-num">01</span>
+        <h3 data-i18n="dest.roma.h3">Roma</h3>
+        <p class="dest-item-sub" data-i18n="dest.roma.sub">Aurelio · Prati · Vaticano</p>
+        <p class="dest-item-desc" data-i18n="dest.roma.p">Camere intime nel cuore di Roma, tra giardini privati e terrazze con vista.</p>
+        <span class="dest-item-cta" data-i18n="dest.roma.btn">Scopri Roma →</span>
+      </div>
+    </a>
 
-      <article class="dest-card fade-up">
-        <div class="dest-card-bg" style="background-image:url('https://casapalmeri.it/wp-content/uploads/2025/05/Web_IMG7209.jpg')"></div>
-        <div class="dest-card-overlay"></div>
-        <div class="dest-card-body">
-          <h3 data-i18n="dest.noto.h3">Noto</h3>
-          <p class="dest-card-sub" data-i18n="dest.noto.sub">Centro storico UNESCO</p>
-          <p data-i18n="dest.noto.p">Suite in un palazzo barocco nel cuore di Noto, con ristorante e degustazioni.</p>
-          <a href="noto.html" class="btn btn-primary" data-i18n="dest.noto.btn">Scopri Noto</a>
-        </div>
-      </article>
+    <a href="noto.html" class="dest-item" role="listitem">
+      <div class="dest-item-bg" style="background-image:url('https://casapalmeri.it/wp-content/uploads/2025/05/Web_IMG7209.jpg')"></div>
+      <div class="dest-item-overlay"></div>
+      <div class="dest-item-body">
+        <span class="dest-item-num">02</span>
+        <h3 data-i18n="dest.noto.h3">Noto</h3>
+        <p class="dest-item-sub" data-i18n="dest.noto.sub">Centro storico UNESCO</p>
+        <p class="dest-item-desc" data-i18n="dest.noto.p">Suite in un palazzo barocco nel cuore di Noto, con ristorante e degustazioni.</p>
+        <span class="dest-item-cta" data-i18n="dest.noto.btn">Scopri Noto →</span>
+      </div>
+    </a>
 
-      <article class="dest-card fade-up">
-        <div class="dest-card-bg" style="background-image:url('https://images.squarespace-cdn.com/content/v1/60acae33b87e2e22504f863e/c5abd7b6-b928-4d52-835d-435a180bac53/Palmeri_Home.jpg')"></div>
-        <div class="dest-card-overlay"></div>
-        <div class="dest-card-body">
-          <h3 data-i18n="dest.avola.h3">Avola</h3>
-          <p class="dest-card-sub" data-i18n="dest.avola.sub">Tenuta Palmeri · Sicilia</p>
-          <p data-i18n="dest.avola.p">Appartamenti immersi in 12 ettari di vigneti biologici nel cuore della Sicilia.</p>
-          <a href="avola.html" class="btn btn-primary" data-i18n="dest.avola.btn">Scopri Avola</a>
-        </div>
-      </article>
-    </div>
-  </section>
+    <a href="avola.html" class="dest-item" role="listitem">
+      <div class="dest-item-bg" style="background-image:url('https://images.squarespace-cdn.com/content/v1/60acae33b87e2e22504f863e/c5abd7b6-b928-4d52-835d-435a180bac53/Palmeri_Home.jpg')"></div>
+      <div class="dest-item-overlay"></div>
+      <div class="dest-item-body">
+        <span class="dest-item-num">03</span>
+        <h3 data-i18n="dest.avola.h3">Avola</h3>
+        <p class="dest-item-sub" data-i18n="dest.avola.sub">Tenuta Palmeri · Sicilia</p>
+        <p class="dest-item-desc" data-i18n="dest.avola.p">Appartamenti immersi in 12 ettari di vigneti biologici nel cuore della Sicilia.</p>
+        <span class="dest-item-cta" data-i18n="dest.avola.btn">Scopri Avola →</span>
+      </div>
+    </a>
 
-  <!-- ── Brand story ────────────────────────────────────────────── -->
+  </div>
+
+  <!-- ── Brand story ────────────────────────────────────────── -->
   <section class="section" id="storia">
     <div class="brand-story fade-up">
       <span class="eyebrow" data-i18n="brand.eyebrow">La nostra storia</span>
       <h2 data-i18n="brand.h2">Una famiglia, tre radici italiane</h2>
-      <div class="divider"></div>
-      <blockquote class="mt-md" data-i18n="brand.quote">&ldquo;Abbiamo trovato nell'Italia il nostro cuore pulsante. Ogni casa porta il nome Palmeri: un ulivo, una radice, un invito a rallentare.&rdquo;</blockquote>
+      <span class="rule center"></span>
+      <blockquote data-i18n="brand.quote">&ldquo;Abbiamo trovato nell'Italia il nostro cuore pulsante. Ogni casa porta il nome Palmeri: un ulivo, una radice, un invito a rallentare.&rdquo;</blockquote>
       <p data-i18n="brand.p">La famiglia Breitschmid-Heiniger, svizzero-italiana, ha costruito nel tempo un mosaico di ospitalità autentica. A Roma la tranquillità dell'Aurelio, a Noto lo splendore barocco e la cucina biologica delle Quattro Sorelle, ad Avola i vigneti e le cantine della Tenuta Palmeri. Un filo rosso li unisce: la cura per le persone, i prodotti della terra e i vini naturali.</p>
+      <div class="stats-row">
+        <div class="stat-item">
+          <div class="stat-num">3</div>
+          <div class="stat-label">Destinazioni</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-num">8+</div>
+          <div class="stat-label">Camere &amp; Suite</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-num">12ha</div>
+          <div class="stat-label">Vigneti biologici</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-num">1</div>
+          <div class="stat-label">Famiglia</div>
+        </div>
+      </div>
     </div>
   </section>
 
-  <!-- ── Wine banner ────────────────────────────────────────────── -->
-  <section class="wine-banner">
-    <div class="fade-up">
-      <span class="eyebrow" data-i18n="wine.eyebrow">I vini della Tenuta</span>
-      <h2 data-i18n="wine.h2">Nero d'Avola, Frappato e molto altro</h2>
-      <p data-i18n="wine.p">I vini biologici e biodinamici della Tenuta Palmeri sono il fil rouge di ogni esperienza Casa Palmeri. Disponibili online e in degustazione ad Avola e Noto.</p>
-      <a href="https://sitenrain.ch/sortiment" target="_blank" rel="noopener" class="btn btn-outline" data-i18n="wine.btn">Visita l'online shop</a>
+  <!-- ── Wines CTA dark ─────────────────────────────────────── -->
+  <section class="cta-dark">
+    <span class="eyebrow" data-i18n="wine.eyebrow">I vini della Tenuta</span>
+    <h2 data-i18n="wine.h2">Nero d'Avola, Frappato e molto altro</h2>
+    <p data-i18n="wine.p">I vini biologici e biodinamici della Tenuta Palmeri sono il fil rouge di ogni esperienza Casa Palmeri. Disponibili online e in degustazione ad Avola e Noto.</p>
+    <div class="cta-dark-btns">
+      <a href="https://sitenrain.ch/sortiment" target="_blank" rel="noopener" class="btn btn-outline-light" data-i18n="wine.btn">Visita l'online shop</a>
+      <a href="avola.html" class="btn btn-text-light">Tenuta Palmeri →</a>
     </div>
   </section>
 
 </main>
 
-<!-- ── Footer ─────────────────────────────────────────────────── -->
+<!-- ── Footer ─────────────────────────────────────────────── -->
 <footer class="footer">
   <div class="footer-grid">
     <div class="footer-brand">

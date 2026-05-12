@@ -3,6 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="index, follow">
   <title>Tenuta Palmeri Avola — Agriturismo biologico Avola, vini Sicilia</title>
   <meta name="description" content="Tenuta Palmeri Avola: 12 ettari certificati biologici in Sicilia. Appartamenti tra i vigneti, vini Nero d'Avola e Frappato, olio extravergine, tour della tenuta e degustazioni. Agriturismo biologico Avola.">
 
@@ -12,12 +13,15 @@
   <meta property="og:site_name"   content="Casa Palmeri">
   <meta property="og:title"       content="Tenuta Palmeri Avola — Agriturismo biologico, vini Sicilia">
   <meta property="og:description" content="12 ettari biologici ad Avola, Sicilia. Appartamenti tra i vigneti, Nero d'Avola, Frappato, olio extravergine. Tour, degustazioni, prodotti artigianali.">
-  <meta property="og:image"       content="https://images.unsplash.com/photo-1474722883778-792e7990302f?w=1200&q=80">
+  <meta property="og:image"       content="https://images.squarespace-cdn.com/content/v1/60acae33b87e2e22504f863e/c5abd7b6-b928-4d52-835d-435a180bac53/Palmeri_Home.jpg">
   <meta property="og:url"         content="https://casapalmeri.it/avola">
+  <meta name="twitter:card"       content="summary_large_image">
+  <meta name="twitter:image"      content="https://images.squarespace-cdn.com/content/v1/60acae33b87e2e22504f863e/c5abd7b6-b928-4d52-835d-435a180bac53/Palmeri_Home.jpg">
 
+  <link rel="preload" as="image" href="https://images.squarespace-cdn.com/content/v1/60acae33b87e2e22504f863e/c5abd7b6-b928-4d52-835d-435a180bac53/Palmeri_Home.jpg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;1,400&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 
   <script type="application/ld+json">
@@ -35,7 +39,7 @@
     "telephone": "+393922538500",
     "email": "info@casapalmeri.it",
     "url": "https://www.tenutapalmeri.it",
-    "image": "https://images.unsplash.com/photo-1474722883778-792e7990302f?w=1200&q=80",
+    "image": "https://images.squarespace-cdn.com/content/v1/60acae33b87e2e22504f863e/c5abd7b6-b928-4d52-835d-435a180bac53/Palmeri_Home.jpg",
     "sameAs": [
       "https://www.tenutapalmeri.it",
       "https://sitenrain.ch/sortiment"
@@ -63,7 +67,7 @@
       <button class="lang-btn" data-lang="de" aria-pressed="false">DE</button>
       <button class="lang-btn" data-lang="en" aria-pressed="false">EN</button>
     </div>
-    <button class="hamburger" id="hamburger" aria-label="Menu">
+    <button class="hamburger" id="hamburger" aria-label="Menu" aria-expanded="false">
       <span></span><span></span><span></span>
     </button>
   </div>
@@ -72,7 +76,7 @@
 
 <main>
 
-  <!-- ── Page hero ──────────────────────────────────────────────── -->
+  <!-- ── Page hero ──────────────────────────────────────────── -->
   <header class="page-hero">
     <div class="page-hero-bg" style="background-image:url('https://images.squarespace-cdn.com/content/v1/60acae33b87e2e22504f863e/c5abd7b6-b928-4d52-835d-435a180bac53/Palmeri_Home.jpg')"></div>
     <div class="page-hero-overlay"></div>
@@ -83,109 +87,104 @@
     </div>
   </header>
 
-  <!-- ── Intro ───────────────────────────────────────────────────── -->
+  <!-- ── Intro ───────────────────────────────────────────────── -->
   <section class="section">
     <div class="brand-story fade-up">
       <span class="eyebrow" data-i18n="intro.eyebrow">La tenuta</span>
       <h2 data-i18n="intro.h2">Dove nasce il vino Palmeri</h2>
-      <div class="divider"></div>
-      <blockquote class="mt-md" data-i18n="intro.quote">&ldquo;Avola è il cuore della nostra storia: qui la terra rossa produce il Nero d'Avola più autentico, le olive danno un olio d'oro, e i mandorli fioriscono ogni febbraio come una promessa di primavera.&rdquo;</blockquote>
+      <span class="rule center"></span>
+      <blockquote data-i18n="intro.quote">&ldquo;Avola è il cuore della nostra storia: qui la terra rossa produce il Nero d'Avola più autentico, le olive danno un olio d'oro, e i mandorli fioriscono ogni febbraio come una promessa di primavera.&rdquo;</blockquote>
       <p data-i18n="intro.p">La Tenuta Palmeri si estende su 12 ettari a certificazione biologica nella zona di Siracusa, in Sicilia. I vitigni autoctoni — Nero d'Avola, Frappato e bianchi locali — crescono in un paesaggio mediterraneo incontaminato. Gli appartamenti agriturismo sono immersi direttamente tra i vigneti: un'esperienza di vita rurale autentica, lontana dal turismo di massa.</p>
-      <div class="mt-sm" style="display:flex;gap:.75rem;justify-content:center;flex-wrap:wrap">
-        <a href="https://www.tenutapalmeri.it" target="_blank" rel="noopener" class="btn btn-olive" data-i18n="intro.cta.tenuta">Visita il sito della Tenuta</a>
+      <div style="display:flex;gap:1.5rem;justify-content:center;flex-wrap:wrap;margin-top:2.5rem">
+        <a href="https://www.tenutapalmeri.it" target="_blank" rel="noopener" class="btn btn-filled" data-i18n="intro.cta.tenuta">Visita il sito della Tenuta</a>
         <a href="https://sitenrain.ch/sortiment" target="_blank" rel="noopener" class="btn btn-outline-dark" data-i18n="intro.cta.shop">Acquista i vini online</a>
       </div>
     </div>
   </section>
 
-  <!-- ── Products ───────────────────────────────────────────────── -->
+  <!-- ── Products ───────────────────────────────────────────── -->
   <section class="section section-alt" id="prodotti">
-    <div class="section-header fade-up">
-      <span class="eyebrow" data-i18n="products.eyebrow">I prodotti</span>
-      <h2 data-i18n="products.h2">Il sapore della Tenuta</h2>
-      <div class="divider"></div>
-      <p class="mt-xs" data-i18n="products.p">Tutto ciò che nasce dalla Tenuta Palmeri porta il marchio della cura biologica e della tradizione siciliana.</p>
-    </div>
+    <div class="container">
+      <div class="section-header fade-up">
+        <span class="eyebrow" data-i18n="products.eyebrow">I prodotti</span>
+        <h2 data-i18n="products.h2">Il sapore della Tenuta</h2>
+        <span class="rule"></span>
+        <p data-i18n="products.p">Tutto ciò che nasce dalla Tenuta Palmeri porta il marchio della cura biologica e della tradizione siciliana.</p>
+      </div>
 
-    <div class="products-grid">
-      <div class="product-card fade-up">
-        <div class="p-icon">🍷</div>
-        <h4 data-i18n="prod1.title">Nero d'Avola</h4>
-        <p data-i18n="prod1.desc">Il grande rosso della Sicilia. Biologico e biodinamico, espressione autentica del terroir di Avola.</p>
+      <div class="products-grid">
+        <div class="product-card fade-up">
+          <div class="p-icon">🍷</div>
+          <h4 data-i18n="prod1.title">Nero d'Avola</h4>
+          <p data-i18n="prod1.desc">Il grande rosso della Sicilia. Biologico e biodinamico, espressione autentica del terroir di Avola.</p>
+        </div>
+        <div class="product-card fade-up">
+          <div class="p-icon">🍷</div>
+          <h4 data-i18n="prod2.title">Frappato</h4>
+          <p data-i18n="prod2.desc">Fruttato, elegante, leggero. Il rosso siciliano amato da chi cerca freschezza e bevibilità.</p>
+        </div>
+        <div class="product-card fade-up">
+          <div class="p-icon">🥂</div>
+          <h4 data-i18n="prod3.title">Vini bianchi</h4>
+          <p data-i18n="prod3.desc">Varietali bianchi autoctoni, vinificati in purezza. Freschi, minerali, espressivi.</p>
+        </div>
+        <div class="product-card fade-up">
+          <div class="p-icon">🫒</div>
+          <h4 data-i18n="prod4.title">Olio extravergine</h4>
+          <p data-i18n="prod4.desc">Pressatura a freddo, raccolta a mano. Un olio d'oliva biologico dai profumi intensi e dal sapore netto.</p>
+        </div>
+        <div class="product-card fade-up">
+          <div class="p-icon">🍊</div>
+          <h4 data-i18n="prod5.title">Marmellate artigianali</h4>
+          <p data-i18n="prod5.desc">Albicocca, arancia, limone: frutti biologici della Tenuta trasformati in confetture dal gusto autentico.</p>
+        </div>
+        <div class="product-card fade-up">
+          <div class="p-icon">🌰</div>
+          <h4 data-i18n="prod6.title">Mandorle tostate</h4>
+          <p data-i18n="prod6.desc">Le mandorle di Avola, celebri nel mondo. Tostate artigianalmente, biologiche, da gustare o regalare.</p>
+        </div>
       </div>
-      <div class="product-card fade-up">
-        <div class="p-icon">🍷</div>
-        <h4 data-i18n="prod2.title">Frappato</h4>
-        <p data-i18n="prod2.desc">Fruttato, elegante, leggero. Il rosso siciliano amato da chi cerca freschezza e bevibilità.</p>
-      </div>
-      <div class="product-card fade-up">
-        <div class="p-icon">🥂</div>
-        <h4 data-i18n="prod3.title">Vini bianchi</h4>
-        <p data-i18n="prod3.desc">Varietali bianchi autoctoni, vinificati in purezza. Freschi, minerali, espressivi.</p>
-      </div>
-      <div class="product-card fade-up">
-        <div class="p-icon">🫒</div>
-        <h4 data-i18n="prod4.title">Olio extravergine</h4>
-        <p data-i18n="prod4.desc">Pressatura a freddo, raccolta a mano. Un olio d'oliva biologico dai profumi intensi e dal sapore netto.</p>
-      </div>
-      <div class="product-card fade-up">
-        <div class="p-icon">🍊</div>
-        <h4 data-i18n="prod5.title">Marmellate artigianali</h4>
-        <p data-i18n="prod5.desc">Albicocca, arancia, limone: frutti biologici della Tenuta trasformati in confetture dal gusto autentico.</p>
-      </div>
-      <div class="product-card fade-up">
-        <div class="p-icon">🌰</div>
-        <h4 data-i18n="prod6.title">Mandorle tostate</h4>
-        <p data-i18n="prod6.desc">Le mandorle di Avola, celebri nel mondo. Tostate artigianalmente, biologiche, da gustare o regalare.</p>
-      </div>
-    </div>
 
-    <div class="text-center mt-lg fade-up">
-      <a href="https://sitenrain.ch/sortiment" target="_blank" rel="noopener" class="btn btn-primary" data-i18n="products.shop.btn">Acquista online</a>
+      <div class="text-center mt-lg fade-up">
+        <a href="https://sitenrain.ch/sortiment" target="_blank" rel="noopener" class="btn btn-filled" data-i18n="products.shop.btn">Acquista online</a>
+      </div>
     </div>
   </section>
 
-  <!-- ── Experiences ─────────────────────────────────────────────── -->
+  <!-- ── Experiences ─────────────────────────────────────────── -->
   <section class="section" id="esperienze">
-    <div class="section-header fade-up">
-      <span class="eyebrow" data-i18n="exp.eyebrow">Esperienze</span>
-      <h2 data-i18n="exp.h2">Vivere la Tenuta</h2>
-      <div class="divider"></div>
-    </div>
-
-    <div class="exp-grid">
-      <div class="exp-item fade-up">
-        <div class="exp-icon">
-          <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5"><path stroke-linecap="round" stroke-linejoin="round" d="M9 6.75V15m6-6v8.25m.503 3.498l4.875-2.437c.381-.19.622-.58.622-1.006V4.82c0-.836-.88-1.38-1.628-1.006l-3.869 1.934c-.317.159-.69.159-1.006 0L9.503 3.252a1.125 1.125 0 00-1.006 0L3.622 5.689C3.24 5.88 3 6.27 3 6.695V19.18c0 .836.88 1.38 1.628 1.006l3.869-1.934c.317-.159.69-.159 1.006 0l4.994 2.497c.317.158.69.158 1.006 0z"/></svg>
-        </div>
-        <h4 data-i18n="exp1.title">Tour della tenuta</h4>
-        <p data-i18n="exp1.desc">Passeggiata guidata tra i vigneti biologici, gli ulivi e i mandorli. La storia della famiglia raccontata dal paesaggio.</p>
+    <div class="container">
+      <div class="section-header fade-up">
+        <span class="eyebrow" data-i18n="exp.eyebrow">Esperienze</span>
+        <h2 data-i18n="exp.h2">Vivere la Tenuta</h2>
+        <span class="rule"></span>
       </div>
-      <div class="exp-item fade-up">
-        <div class="exp-icon">
-          <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5"><path stroke-linecap="round" stroke-linejoin="round" d="M9.75 3.104v5.714a2.25 2.25 0 01-.659 1.591L5 14.5M9.75 3.104c-.251.023-.501.05-.75.082m.75-.082a24.301 24.301 0 014.5 0m0 0v5.714c0 .597.237 1.17.659 1.591L19.8 15.3M14.25 3.104c.251.023.501.05.75.082M19.8 15.3l-1.57.393A9.065 9.065 0 0112 15a9.065 9.065 0 00-6.23-.693L5 14.5m14.8.8l1.402 1.402c1.232 1.232.65 3.318-1.067 3.611A48.309 48.309 0 0112 21c-2.773 0-5.491-.235-8.135-.687-1.718-.293-2.3-2.379-1.067-3.61L5 14.5"/></svg>
+      <div class="exp-grid">
+        <div class="exp-item fade-up">
+          <span class="exp-num">01</span>
+          <h4 data-i18n="exp1.title">Tour della tenuta</h4>
+          <p data-i18n="exp1.desc">Passeggiata guidata tra i vigneti biologici, gli ulivi e i mandorli. La storia della famiglia raccontata dal paesaggio.</p>
         </div>
-        <h4 data-i18n="exp2.title">Visita in cantina e degustazione</h4>
-        <p data-i18n="exp2.desc">Scoprite il processo di vinificazione biologica e assaggiate direttamente Nero d'Avola, Frappato e bianchi.</p>
-      </div>
-      <div class="exp-item fade-up">
-        <div class="exp-icon">
-          <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5"><path stroke-linecap="round" stroke-linejoin="round" d="M15.362 5.214A8.252 8.252 0 0112 21 8.25 8.25 0 016.038 7.048 8.287 8.287 0 009 9.6a8.983 8.983 0 013.361-6.867 8.21 8.21 0 003 2.48z"/><path stroke-linecap="round" stroke-linejoin="round" d="M12 18a3.75 3.75 0 00.495-7.467 5.99 5.99 0 00-1.925 3.546 5.974 5.974 0 01-2.133-1A3.75 3.75 0 0012 18z"/></svg>
+        <div class="exp-item fade-up">
+          <span class="exp-num">02</span>
+          <h4 data-i18n="exp2.title">Visita in cantina e degustazione</h4>
+          <p data-i18n="exp2.desc">Scoprite il processo di vinificazione biologica e assaggiate direttamente Nero d'Avola, Frappato e bianchi.</p>
         </div>
-        <h4 data-i18n="exp3.title">Cucina con i prodotti della tenuta</h4>
-        <p data-i18n="exp3.desc">Preparate piatti siciliani con olio, mandorle e agrumi della Tenuta. Un'esperienza di cucina biologica autentica.</p>
-      </div>
-      <div class="exp-item fade-up">
-        <div class="exp-icon">
-          <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5"><path stroke-linecap="round" stroke-linejoin="round" d="M20.25 7.5l-.625 10.632a2.25 2.25 0 01-2.247 2.118H6.622a2.25 2.25 0 01-2.247-2.118L3.75 7.5M10 11.25h4M3.375 7.5h17.25c.621 0 1.125-.504 1.125-1.125v-1.5c0-.621-.504-1.125-1.125-1.125H3.375c-.621 0-1.125.504-1.125 1.125v1.5c0 .621.504 1.125 1.125 1.125z"/></svg>
+        <div class="exp-item fade-up">
+          <span class="exp-num">03</span>
+          <h4 data-i18n="exp3.title">Cucina con i prodotti della tenuta</h4>
+          <p data-i18n="exp3.desc">Preparate piatti siciliani con olio, mandorle e agrumi della Tenuta. Un'esperienza di cucina biologica autentica.</p>
         </div>
-        <h4 data-i18n="exp4.title">Acquisto diretto</h4>
-        <p data-i18n="exp4.desc">Vini, olio, marmellate e mandorle disponibili per l'acquisto diretto in tenuta o tramite il nostro shop online.</p>
+        <div class="exp-item fade-up">
+          <span class="exp-num">04</span>
+          <h4 data-i18n="exp4.title">Acquisto diretto</h4>
+          <p data-i18n="exp4.desc">Vini, olio, marmellate e mandorle disponibili per l'acquisto diretto in tenuta o tramite il nostro shop online.</p>
+        </div>
       </div>
     </div>
   </section>
 
-  <!-- ── Tenuta CTA ──────────────────────────────────────────────── -->
+  <!-- ── Tenuta CTA ──────────────────────────────────────────── -->
   <section class="tenuta-cta">
     <div class="tenuta-cta-bg" style="background-image:url('https://images.squarespace-cdn.com/content/v1/60acae33b87e2e22504f863e/c5abd7b6-b928-4d52-835d-435a180bac53/Palmeri_Home.jpg')"></div>
     <div class="tenuta-cta-overlay"></div>
@@ -193,44 +192,46 @@
       <span class="eyebrow" data-i18n="cta.eyebrow">Tenuta Palmeri</span>
       <h2 data-i18n="cta.h2">Il sito ufficiale della Tenuta</h2>
       <p data-i18n="cta.p">Per informazioni complete sulla tenuta, le annate, gli appartamenti e le prenotazioni dirette, visitate il sito ufficiale di Tenuta Palmeri.</p>
-      <div style="display:flex;gap:1rem;justify-content:center;flex-wrap:wrap">
-        <a href="https://www.tenutapalmeri.it" target="_blank" rel="noopener" class="btn btn-primary" data-i18n="cta.btn.tenuta">Visita il sito della Tenuta</a>
-        <a href="https://sitenrain.ch/sortiment" target="_blank" rel="noopener" class="btn btn-outline" data-i18n="cta.btn.shop">Online Shop</a>
+      <div class="tenuta-cta-btns">
+        <a href="https://www.tenutapalmeri.it" target="_blank" rel="noopener" class="btn btn-filled" data-i18n="cta.btn.tenuta">Visita il sito della Tenuta</a>
+        <a href="https://sitenrain.ch/sortiment" target="_blank" rel="noopener" class="btn btn-outline-light" data-i18n="cta.btn.shop">Online Shop</a>
       </div>
     </div>
   </section>
 
-  <!-- ── Contact ─────────────────────────────────────────────────── -->
+  <!-- ── Contact ─────────────────────────────────────────────── -->
   <section class="section" id="contatti">
-    <div class="section-header fade-up">
-      <span class="eyebrow" data-i18n="contact.eyebrow">Contatti</span>
-      <h2 data-i18n="contact.h2">Tenuta Palmeri, Avola</h2>
-      <div class="divider"></div>
-    </div>
-    <div class="contact-grid container fade-up">
-      <div class="contact-item">
-        <span class="contact-label" data-i18n="contact.addr.label">Indirizzo</span>
-        <span data-i18n="contact.addr.value">Avola, Siracusa, Sicilia</span>
+    <div class="container">
+      <div class="section-header fade-up">
+        <span class="eyebrow" data-i18n="contact.eyebrow">Contatti</span>
+        <h2 data-i18n="contact.h2">Tenuta Palmeri, Avola</h2>
+        <span class="rule"></span>
       </div>
-      <div class="contact-item">
-        <span class="contact-label" data-i18n="contact.phone.label">Telefono</span>
-        <a href="tel:+393922538500">+39 392 25 38 500</a>
-      </div>
-      <div class="contact-item">
-        <span class="contact-label" data-i18n="contact.email.label">Email</span>
-        <a href="mailto:info@casapalmeri.it">info@casapalmeri.it</a>
-      </div>
-      <div class="contact-item">
-        <span class="contact-label" data-i18n="contact.web.label">Siti web</span>
-        <a href="https://www.tenutapalmeri.it" target="_blank" rel="noopener">tenutapalmeri.it</a>
-        <a href="https://sitenrain.ch/sortiment" target="_blank" rel="noopener" data-i18n="contact.shop.link">Online Shop</a>
+      <div class="contact-grid fade-up">
+        <div class="contact-item">
+          <span class="contact-label" data-i18n="contact.addr.label">Indirizzo</span>
+          <span data-i18n="contact.addr.value">Avola, Siracusa, Sicilia</span>
+        </div>
+        <div class="contact-item">
+          <span class="contact-label" data-i18n="contact.phone.label">Telefono</span>
+          <a href="tel:+393922538500">+39 392 25 38 500</a>
+        </div>
+        <div class="contact-item">
+          <span class="contact-label" data-i18n="contact.email.label">Email</span>
+          <a href="mailto:info@casapalmeri.it">info@casapalmeri.it</a>
+        </div>
+        <div class="contact-item">
+          <span class="contact-label" data-i18n="contact.web.label">Siti web</span>
+          <a href="https://www.tenutapalmeri.it" target="_blank" rel="noopener">tenutapalmeri.it</a>
+          <a href="https://sitenrain.ch/sortiment" target="_blank" rel="noopener" data-i18n="contact.shop.link">Online Shop</a>
+        </div>
       </div>
     </div>
   </section>
 
 </main>
 
-<!-- ── Footer ─────────────────────────────────────────────────── -->
+<!-- ── Footer ─────────────────────────────────────────────── -->
 <footer class="footer">
   <div class="footer-grid">
     <div class="footer-brand">
