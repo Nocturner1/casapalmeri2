@@ -1,0 +1,8 @@
+{
+  "cleanUrls": true,
+  "rewrites": [
+    { "source": "/roma",  "destination": "/roma.html"  },
+    { "source": "/noto",  "destination": "/noto.html"  },
+    { "source": "/avola", "destination": "/avola.html" }
+  ]
+}

@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Casa Palmeri — Ospitalità autentica a Roma, Noto e Avola</title>
+  <meta name="description" content="Casa Palmeri: tre destinazioni nel cuore dell'Italia. Camere a Roma Aurelio, suite nel palazzo barocco di Noto, agriturismo biologico ad Avola. Famiglia Breitschmid-Heiniger.">
+
+  <link rel="canonical" href="https://casapalmeri.it/">
+
+  <meta property="og:type"        content="website">
+  <meta property="og:site_name"   content="Casa Palmeri">
+  <meta property="og:title"       content="Casa Palmeri — Ospitalità autentica a Roma, Noto e Avola">
+  <meta property="og:description" content="Tre destinazioni nel cuore dell'Italia: Roma, Noto, Avola. Ospitalità della famiglia Breitschmid-Heiniger.">
+  <meta property="og:image"       content="https://casapalmeri.it/wp-content/uploads/2024/12/logo-per-header.png">
+  <meta property="og:url"         content="https://casapalmeri.it/">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "Casa Palmeri",
+    "description": "Ospitalità italiana autentica della famiglia Breitschmid-Heiniger a Roma, Noto e Avola.",
+    "url": "https://casapalmeri.it",
+    "logo": "https://casapalmeri.it/wp-content/uploads/2024/12/logo-per-header.png",
+    "email": "info@casapalmeri.it",
+    "telephone": "+393922538500",
+    "sameAs": [
+      "https://www.instagram.com/casapalmeri/",
+      "https://www.facebook.com/profile.php?id=61560228309914"
+    ],
+    "parentOrganization": {
+      "@type": "Organization",
+      "name": "Sinnvoll Gastro Gruppe",
+      "url": "https://sinnvollgastro.ch"
+    }
+  }
+  </script>
+</head>
+<body>
+
+<nav class="nav" id="main-nav">
+  <a href="index.html" class="nav-logo" aria-label="Casa Palmeri">
+    <img src="https://casapalmeri.it/wp-content/uploads/2024/12/logo-per-header.png" alt="Casa Palmeri" onerror="this.style.display='none'">
+    <span class="nav-logo-text">Casa Palmeri</span>
+  </a>
+  <ul class="nav-links" id="nav-links">
+    <li><a href="roma.html"  data-i18n="nav.roma">Roma</a></li>
+    <li><a href="noto.html"  data-i18n="nav.noto">Noto</a></li>
+    <li><a href="avola.html" data-i18n="nav.avola">Avola</a></li>
+    <li><a href="https://sitenrain.ch/sortiment" target="_blank" rel="noopener" data-i18n="nav.wines">Vini</a></li>
+  </ul>
+  <div class="nav-right">
+    <div class="lang-switcher" role="group" aria-label="Scegli lingua">
+      <button class="lang-btn active" data-lang="it" aria-pressed="true">IT</button>
+      <button class="lang-btn" data-lang="de" aria-pressed="false">DE</button>
+      <button class="lang-btn" data-lang="en" aria-pressed="false">EN</button>
+    </div>
+    <button class="hamburger" id="hamburger" aria-label="Menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+<div class="nav-overlay" id="nav-overlay"></div>
+
+<main>
+
+  <!-- ── Hero ─────────────────────────────────────────────────── -->
+  <section class="hero" id="home">
+    <div class="hero-bg" style="background-image:url('https://images.unsplash.com/photo-1534430480872-3498386e7856?w=1920&q=80')"></div>
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <span class="eyebrow" data-i18n="hero.eyebrow">La famiglia Breitschmid-Heiniger vi dà il benvenuto</span>
+      <h1 data-i18n="hero.h1">Il vostro angolo d'Italia autentica</h1>
+      <p data-i18n="hero.p">Tre destinazioni. Un'anima. La calda ospitalità tra Roma, Noto e Avola.</p>
+      <div class="hero-ctas">
+        <a href="#destinazioni" class="btn btn-primary" data-i18n="hero.cta1">Scopri le destinazioni</a>
+        <a href="roma.html" class="btn btn-outline" data-i18n="hero.cta2">Prenota ora</a>
+      </div>
+    </div>
+    <div class="scroll-hint" aria-hidden="true">
+      <span data-i18n="scroll.hint">Scorri</span>
+      <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/></svg>
+    </div>
+  </section>
+
+  <!-- ── Destinations ──────────────────────────────────────────── -->
+  <section class="section section-alt" id="destinazioni">
+    <div class="section-header fade-up">
+      <span class="eyebrow" data-i18n="dest.eyebrow">Le nostre destinazioni</span>
+      <h2 data-i18n="dest.h2">Tre luoghi, un'anima</h2>
+      <div class="divider"></div>
+      <p class="mt-xs" data-i18n="dest.p">Da Roma a Noto, fino ai vigneti biologici di Avola: ogni luogo porta la firma della famiglia Breitschmid-Heiniger.</p>
+    </div>
+
+    <div class="dest-grid">
+      <article class="dest-card fade-up">
+        <div class="dest-card-bg" style="background-image:url('https://images.unsplash.com/photo-1552832230-c0197dd311b5?w=800&q=80')"></div>
+        <div class="dest-card-overlay"></div>
+        <div class="dest-card-body">
+          <h3 data-i18n="dest.roma.h3">Roma</h3>
+          <p class="dest-card-sub" data-i18n="dest.roma.sub">Aurelio · Prati · Vaticano</p>
+          <p data-i18n="dest.roma.p">Camere intime nel cuore di Roma, tra giardini privati e terrazze con vista.</p>
+          <a href="roma.html" class="btn btn-primary" data-i18n="dest.roma.btn">Scopri Roma</a>
+        </div>
+      </article>
+
+      <article class="dest-card fade-up">
+        <div class="dest-card-bg" style="background-image:url('https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800&q=80')"></div>
+        <div class="dest-card-overlay"></div>
+        <div class="dest-card-body">
+          <h3 data-i18n="dest.noto.h3">Noto</h3>
+          <p class="dest-card-sub" data-i18n="dest.noto.sub">Centro storico UNESCO</p>
+          <p data-i18n="dest.noto.p">Suite in un palazzo barocco nel cuore di Noto, con ristorante e degustazioni.</p>
+          <a href="noto.html" class="btn btn-primary" data-i18n="dest.noto.btn">Scopri Noto</a>
+        </div>
+      </article>
+
+      <article class="dest-card fade-up">
+        <div class="dest-card-bg" style="background-image:url('https://images.unsplash.com/photo-1474722883778-792e7990302f?w=800&q=80')"></div>
+        <div class="dest-card-overlay"></div>
+        <div class="dest-card-body">
+          <h3 data-i18n="dest.avola.h3">Avola</h3>
+          <p class="dest-card-sub" data-i18n="dest.avola.sub">Tenuta Palmeri · Sicilia</p>
+          <p data-i18n="dest.avola.p">Appartamenti immersi in 12 ettari di vigneti biologici nel cuore della Sicilia.</p>
+          <a href="avola.html" class="btn btn-primary" data-i18n="dest.avola.btn">Scopri Avola</a>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- ── Brand story ────────────────────────────────────────────── -->
+  <section class="section" id="storia">
+    <div class="brand-story fade-up">
+      <span class="eyebrow" data-i18n="brand.eyebrow">La nostra storia</span>
+      <h2 data-i18n="brand.h2">Una famiglia, tre radici italiane</h2>
+      <div class="divider"></div>
+      <blockquote class="mt-md" data-i18n="brand.quote">&ldquo;Abbiamo trovato nell'Italia il nostro cuore pulsante. Ogni casa porta il nome Palmeri: un ulivo, una radice, un invito a rallentare.&rdquo;</blockquote>
+      <p data-i18n="brand.p">La famiglia Breitschmid-Heiniger, svizzero-italiana, ha costruito nel tempo un mosaico di ospitalità autentica. A Roma la tranquillità dell'Aurelio, a Noto lo splendore barocco e la cucina biologica delle Quattro Sorelle, ad Avola i vigneti e le cantine della Tenuta Palmeri. Un filo rosso li unisce: la cura per le persone, i prodotti della terra e i vini naturali.</p>
+    </div>
+  </section>
+
+  <!-- ── Wine banner ────────────────────────────────────────────── -->
+  <section class="wine-banner">
+    <div class="fade-up">
+      <span class="eyebrow" data-i18n="wine.eyebrow">I vini della Tenuta</span>
+      <h2 data-i18n="wine.h2">Nero d'Avola, Frappato e molto altro</h2>
+      <p data-i18n="wine.p">I vini biologici e biodinamici della Tenuta Palmeri sono il fil rouge di ogni esperienza Casa Palmeri. Disponibili online e in degustazione ad Avola e Noto.</p>
+      <a href="https://sitenrain.ch/sortiment" target="_blank" rel="noopener" class="btn btn-outline" data-i18n="wine.btn">Visita l'online shop</a>
+    </div>
+  </section>
+
+</main>
+
+<!-- ── Footer ─────────────────────────────────────────────────── -->
+<footer class="footer">
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <img src="https://casapalmeri.it/wp-content/uploads/2024/12/logo-per-header.png" alt="Casa Palmeri" onerror="this.style.display='none'">
+      <p data-i18n="footer.tagline">Ospitalità italiana autentica della famiglia Breitschmid-Heiniger. Tre destinazioni, un'anima.</p>
+      <div class="social-links">
+        <a href="https://www.instagram.com/casapalmeri/" target="_blank" rel="noopener" class="social-link" aria-label="Instagram">
+          <svg viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+        </a>
+        <a href="https://www.facebook.com/profile.php?id=61560228309914" target="_blank" rel="noopener" class="social-link" aria-label="Facebook">
+          <svg viewBox="0 0 24 24"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+        </a>
+      </div>
+    </div>
+
+    <div class="footer-col">
+      <h5 data-i18n="footer.pages.heading">Destinazioni</h5>
+      <ul>
+        <li><a href="roma.html"  data-i18n="nav.roma">Roma</a></li>
+        <li><a href="noto.html"  data-i18n="nav.noto">Noto</a></li>
+        <li><a href="avola.html" data-i18n="nav.avola">Avola</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-col">
+      <h5 data-i18n="footer.partners.heading">Partner</h5>
+      <ul>
+        <li><a href="https://www.breitschmid-heiniger.ch" target="_blank" rel="noopener">Breitschmid-Heiniger</a></li>
+        <li><a href="https://www.tenutapalmeri.it"         target="_blank" rel="noopener">Tenuta Palmeri</a></li>
+        <li><a href="https://sitenrain.ch/sortiment"       target="_blank" rel="noopener">Online Shop</a></li>
+        <li><a href="https://www.enotecapalmeri.ch"        target="_blank" rel="noopener">Enoteca Basel</a></li>
+        <li><a href="https://sinnvollgastro.ch"            target="_blank" rel="noopener">Sinnvoll Gastro</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-col">
+      <h5 data-i18n="footer.contact.heading">Contatti</h5>
+      <ul>
+        <li><a href="mailto:info@casapalmeri.it">info@casapalmeri.it</a></li>
+        <li><a href="tel:+393922538500">+39 392 25 38 500</a></li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <p data-i18n="footer.legal">© 2025 Casa Palmeri · Sinnvoll Gastro Gruppe</p>
+    <a href="https://sinnvollgastro.ch" target="_blank" rel="noopener" style="color:rgba(255,255,255,.3);font-size:.75rem">Sinnvoll Gastro Gruppe</a>
+  </div>
+</footer>
+
+<script>
+window.pageTranslations = {
+  it: {
+    'meta.title': 'Casa Palmeri — Ospitalità autentica a Roma, Noto e Avola',
+    'meta.description': 'Casa Palmeri: tre destinazioni nel cuore dell\'Italia. Camere a Roma Aurelio, suite nel palazzo barocco di Noto, agriturismo biologico ad Avola. Famiglia Breitschmid-Heiniger.',
+    'nav.roma':'Roma','nav.noto':'Noto','nav.avola':'Avola','nav.wines':'Vini',
+    'hero.eyebrow':'La famiglia Breitschmid-Heiniger vi dà il benvenuto',
+    'hero.h1':'Il vostro angolo d\'Italia autentica',
+    'hero.p':'Tre destinazioni. Un\'anima. La calda ospitalità tra Roma, Noto e Avola.',
+    'hero.cta1':'Scopri le destinazioni','hero.cta2':'Prenota ora','scroll.hint':'Scorri',
+    'dest.eyebrow':'Le nostre destinazioni','dest.h2':'Tre luoghi, un\'anima',
+    'dest.p':'Da Roma a Noto, fino ai vigneti biologici di Avola: ogni luogo porta la firma della famiglia Breitschmid-Heiniger.',
+    'dest.roma.h3':'Roma','dest.roma.sub':'Aurelio · Prati · Vaticano',
+    'dest.roma.p':'Camere intime nel cuore di Roma, tra giardini privati e terrazze con vista.','dest.roma.btn':'Scopri Roma',
+    'dest.noto.h3':'Noto','dest.noto.sub':'Centro storico UNESCO',
+    'dest.noto.p':'Suite in un palazzo barocco nel cuore di Noto, con ristorante e degustazioni.','dest.noto.btn':'Scopri Noto',
+    'dest.avola.h3':'Avola','dest.avola.sub':'Tenuta Palmeri · Sicilia',
+    'dest.avola.p':'Appartamenti immersi in 12 ettari di vigneti biologici nel cuore della Sicilia.','dest.avola.btn':'Scopri Avola',
+    'brand.eyebrow':'La nostra storia','brand.h2':'Una famiglia, tre radici italiane',
+    'brand.quote':'&ldquo;Abbiamo trovato nell\'Italia il nostro cuore pulsante. Ogni casa porta il nome Palmeri: un ulivo, una radice, un invito a rallentare.&rdquo;',
+    'brand.p':'La famiglia Breitschmid-Heiniger, svizzero-italiana, ha costruito nel tempo un mosaico di ospitalità autentica. A Roma la tranquillità dell\'Aurelio, a Noto lo splendore barocco e la cucina biologica delle Quattro Sorelle, ad Avola i vigneti e le cantine della Tenuta Palmeri. Un filo rosso li unisce: la cura per le persone, i prodotti della terra e i vini naturali.',
+    'wine.eyebrow':'I vini della Tenuta','wine.h2':'Nero d\'Avola, Frappato e molto altro',
+    'wine.p':'I vini biologici e biodinamici della Tenuta Palmeri sono il fil rouge di ogni esperienza Casa Palmeri. Disponibili online e in degustazione ad Avola e Noto.',
+    'wine.btn':'Visita l\'online shop',
+    'footer.tagline':'Ospitalità italiana autentica della famiglia Breitschmid-Heiniger. Tre destinazioni, un\'anima.',
+    'footer.pages.heading':'Destinazioni','footer.partners.heading':'Partner','footer.contact.heading':'Contatti',
+    'footer.legal':'© 2025 Casa Palmeri · Sinnvoll Gastro Gruppe'
+  },
+  de: {
+    'meta.title':'Casa Palmeri — Authentische Gastfreundschaft in Rom, Noto und Avola',
+    'meta.description':'Casa Palmeri: drei Reiseziele im Herzen Italiens. Zimmer in Rom Aurelio, Suiten im Barockpalast von Noto, biologisches Agriturismo in Avola. Familie Breitschmid-Heiniger.',
+    'nav.roma':'Rom','nav.noto':'Noto','nav.avola':'Avola','nav.wines':'Weine',
+    'hero.eyebrow':'Die Familie Breitschmid-Heiniger heißt Sie willkommen',
+    'hero.h1':'Ihr Stück authentisches Italien',
+    'hero.p':'Drei Reiseziele. Eine Seele. Herzliche Gastfreundschaft zwischen Rom, Noto und Avola.',
+    'hero.cta1':'Reiseziele entdecken','hero.cta2':'Jetzt buchen','scroll.hint':'Scrollen',
+    'dest.eyebrow':'Unsere Reiseziele','dest.h2':'Drei Orte, eine Seele',
+    'dest.p':'Von Rom nach Noto bis zu den biologischen Weinbergen von Avola: jeder Ort trägt die Handschrift der Familie Breitschmid-Heiniger.',
+    'dest.roma.h3':'Rom','dest.roma.sub':'Aurelio · Prati · Vatikan',
+    'dest.roma.p':'Intime Zimmer im Herzen Roms, zwischen privaten Gärten und Terrassen mit Aussicht.','dest.roma.btn':'Rom entdecken',
+    'dest.noto.h3':'Noto','dest.noto.sub':'UNESCO Altstadt',
+    'dest.noto.p':'Suiten in einem Barockpalast im Herzen von Noto, mit Restaurant und Weinproben.','dest.noto.btn':'Noto entdecken',
+    'dest.avola.h3':'Avola','dest.avola.sub':'Tenuta Palmeri · Sizilien',
+    'dest.avola.p':'Ferienwohnungen inmitten von 12 Hektar biologischen Weinbergen im Herzen Siziliens.','dest.avola.btn':'Avola entdecken',
+    'brand.eyebrow':'Unsere Geschichte','brand.h2':'Eine Familie, drei italienische Wurzeln',
+    'brand.quote':'&ldquo;In Italien haben wir unser Herzstück gefunden. Jedes Haus trägt den Namen Palmeri: ein Olivenbaum, eine Wurzel, eine Einladung innezuhalten.&rdquo;',
+    'brand.p':'Die schweizerisch-italienische Familie Breitschmid-Heiniger hat über die Jahre ein Mosaik authentischer Gastfreundschaft aufgebaut. In Rom die Ruhe des Aurelio, in Noto den barocken Glanz und die biologische Küche der Quattro Sorelle, in Avola die Weinberge und Keller der Tenuta Palmeri. Ein roter Faden verbindet alles: die Fürsorge für Menschen, Produkte der Erde und Naturweine.',
+    'wine.eyebrow':'Die Weine der Tenuta','wine.h2':'Nero d\'Avola, Frappato und mehr',
+    'wine.p':'Die biologischen und biodynamischen Weine der Tenuta Palmeri sind der rote Faden jedes Casa Palmeri-Erlebnisses. Online erhältlich und zur Verkostung in Avola und Noto.',
+    'wine.btn':'Online-Shop besuchen',
+    'footer.tagline':'Authentische italienische Gastfreundschaft der Familie Breitschmid-Heiniger. Drei Reiseziele, eine Seele.',
+    'footer.pages.heading':'Reiseziele','footer.partners.heading':'Partner','footer.contact.heading':'Kontakt',
+    'footer.legal':'© 2025 Casa Palmeri · Sinnvoll Gastro Gruppe'
+  },
+  en: {
+    'meta.title':'Casa Palmeri — Authentic Hospitality in Rome, Noto and Avola',
+    'meta.description':'Casa Palmeri: three destinations at the heart of Italy. Rooms in Rome Aurelio, suites in the Baroque palace of Noto, organic agriturismo in Avola. Breitschmid-Heiniger family.',
+    'nav.roma':'Rome','nav.noto':'Noto','nav.avola':'Avola','nav.wines':'Wines',
+    'hero.eyebrow':'The Breitschmid-Heiniger family welcomes you',
+    'hero.h1':'Your Corner of Authentic Italy',
+    'hero.p':'Three destinations. One soul. Warm hospitality across Rome, Noto and Avola.',
+    'hero.cta1':'Discover destinations','hero.cta2':'Book now','scroll.hint':'Scroll',
+    'dest.eyebrow':'Our destinations','dest.h2':'Three places, one soul',
+    'dest.p':'From Rome to Noto, to the organic vineyards of Avola: every place bears the signature of the Breitschmid-Heiniger family.',
+    'dest.roma.h3':'Rome','dest.roma.sub':'Aurelio · Prati · Vatican',
+    'dest.roma.p':'Intimate rooms at the heart of Rome, between private gardens and terraces with views.','dest.roma.btn':'Discover Rome',
+    'dest.noto.h3':'Noto','dest.noto.sub':'UNESCO Historic Centre',
+    'dest.noto.p':'Suites in a Baroque palace at the heart of Noto, with restaurant and wine tastings.','dest.noto.btn':'Discover Noto',
+    'dest.avola.h3':'Avola','dest.avola.sub':'Tenuta Palmeri · Sicily',
+    'dest.avola.p':'Apartments amid 12 hectares of organic vineyards at the heart of Sicily.','dest.avola.btn':'Discover Avola',
+    'brand.eyebrow':'Our story','brand.h2':'One family, three Italian roots',
+    'brand.quote':'&ldquo;We found our heartbeat in Italy. Every house bears the name Palmeri: an olive tree, deep roots, an invitation to slow down.&rdquo;',
+    'brand.p':'The Swiss-Italian Breitschmid-Heiniger family has built over time a mosaic of authentic hospitality. In Rome the tranquillity of the Aurelio neighbourhood, in Noto the Baroque splendour and the organic cuisine of the Quattro Sorelle, in Avola the vineyards and cellars of Tenuta Palmeri. One thread connects them all: the care for people, the land\'s products, and natural wines.',
+    'wine.eyebrow':'Wines from the Estate','wine.h2':'Nero d\'Avola, Frappato and more',
+    'wine.p':'The organic and biodynamic wines of Tenuta Palmeri are the common thread of every Casa Palmeri experience. Available online and for tasting in Avola and Noto.',
+    'wine.btn':'Visit the online shop',
+    'footer.tagline':'Authentic Italian hospitality from the Breitschmid-Heiniger family. Three destinations, one soul.',
+    'footer.pages.heading':'Destinations','footer.partners.heading':'Partners','footer.contact.heading':'Contact',
+    'footer.legal':'© 2025 Casa Palmeri · Sinnvoll Gastro Gruppe'
+  }
+};
+</script>
+<script src="main.js"></script>
+</body>
+</html>
